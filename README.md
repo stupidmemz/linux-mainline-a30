@@ -1,5 +1,10 @@
 # linux-mainline-a30
 
+## Project is currently frozen.
+
+A few weeks ago i upgraded the build pc and currently my linux distro does not want to boot.
+I'm in the process of recovering files but i might have to rework the entire project entirely because of this reason alone.
+
 
 
 ## ⚠️ Read this before flashing anything
