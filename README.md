@@ -53,6 +53,8 @@ To go back to Android, flash your backed-up `boot.img` the same way (select the 
 
 ## Known issues and notes
 
+**Read the issues below for 0.9.0-PRIMARY**
+
 - **The pre-boot menu may only show "Continue boot" (or just "Boot").** Tap anywhere on the screen, or
   press any button except power, to show the other options.
 - **The kernel version string is not final.** Early releases such as `0.9.0-PRIMARY` do not show their own
